@@ -1228,6 +1228,9 @@ body:not(.menu-open) #hd{background:var(--bg-1)}
 .ft .legal,.ft .legal p,.ft .legal .lh{font-size:13px;line-height:18px}
 .ft .sm a{font-size:13px}
 @media (max-width:860px){.ft .legal,.ft .legal p,.ft .legal .lh{font-size:12px;line-height:17px}}
+/* 같은 날 추가: Academy 카드 설명, Insights 매거진과 웰스가이드 설명도 17에서 16px로 한 단계 작게.
+   데스크톱만(모바일은 Academy 설명이 이미 15px, Insights 설명은 숨김) */
+@media (min-width:861px){#academy .aca-it .meta>div>p,#insights .mag-tx>p,#insights .wg p{font-size:16px;line-height:24px}}
 </style>
 <style id="insights-btn-1210">
 /* 모바일 Insights 버튼 (2026-12-10): 이번 호 읽기, 지난 호 읽기, PDF 보기를 썸네일 아래 큰 버튼에서
@@ -1239,6 +1242,21 @@ body:not(.menu-open) #hd{background:var(--bg-1)}
   #insights .mag-tx>.acts,#insights .wg .acts{grid-column:2;grid-row:5;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin:10px 0 0}
   #insights .acts>a,#insights .acts>button,#insights .acts .back2 a{height:32px;padding:0 8px;font-size:13px;line-height:18px;justify-content:center}
 }
+</style>
+<style id="sem-nodate-1210">
+/* 첫 페이지 Seminar 목록 날짜 숨김 (2026-12-10): 날짜가 어색하다고 해서 글자만 숨김.
+   날짜 값(data-date)은 진행 중, 지난 세미나 판단에 계속 쓰임. academy.html 목록의 날짜는 그대로 */
+#academy #semLs .dt{display:none}
+#academy #semLs li{grid-template-columns:minmax(0,1fr) auto}
+@media (max-width:860px){#academy #semLs li{grid-template-columns:minmax(0,1fr) auto}#academy #semLs a.lk{grid-column:2}}
+/* 섹션 소개 글 (같은 날): Academy 소개 글을 한 단계 작게, 행간 조금 좁게 한 뒤 Solutions, People, Insights도 같게 맞춤.
+   데스크톱 17/26에서 16/22px, 모바일 16/24에서 15/21px.
+   People 그룹 설명(전문가 그룹 등)도 데스크톱만 17/26에서 16/24px로, Solutions 설명과 같게 */
+#solutions .sec-hd p,#people .sec-hd p,#academy .sec-hd p,#insights .sec-hd p{font-size:16px;line-height:22px}
+@media (max-width:860px){#solutions .sec-hd p,#people .sec-hd p,#academy .sec-hd p,#insights .sec-hd p{font-size:15px;line-height:21px}}
+@media (min-width:861px){#people .grp-lb p{font-size:16px;line-height:24px}}
+/* 소개 글 둘째 문장(span) 위 4px 여백을 없애 모든 줄 사이 간격을 행간 하나로 같게 */
+#solutions .sec-hd p span,#academy .sec-hd p span,#insights .sec-hd p span{margin-top:0}
 </style>
 <meta name="robots" content="noindex, nofollow">
 </head>
