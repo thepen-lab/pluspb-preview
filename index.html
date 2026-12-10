@@ -1258,14 +1258,6 @@ body:not(.menu-open) #hd{background:var(--bg-1)}
 /* 소개 글 둘째 문장(span) 위 4px 여백을 없애 모든 줄 사이 간격을 행간 하나로 같게 */
 #solutions .sec-hd p span,#academy .sec-hd p span,#insights .sec-hd p span{margin-top:0}
 </style>
-<style id="hero-sub-1210">
-/* 메인 비주얼 설명 한 줄 (2026-12-10): 카피 아래 개인 맞춤형 자산관리 설계 문장. 데스크톱은 "전문가 그룹" 왼쪽 끝에 맞춰 오른쪽에 두 줄로(폭 = 카피 크기 x 4.375, "전문가 그룹" 글자 폭),
-   모바일은 PRIVATE BANKING 줄 아래 왼쪽. 회색 C1 크기(.hero-sub 기존 값). 처음 열 때 "전문가 그룹" 다음에 나타남 */
-.hero .hero-sub{text-wrap:balance}
-@media (min-width:861px){.hero-bt>.hero-sub{grid-column:1;justify-self:end;width:calc(var(--t1-fs) * 4.375);max-width:none;margin-top:var(--space-4)}}
-@media (min-width:861px) and (max-width:902px){.hero-bt>.hero-sub{width:calc(80px * 4.375)}}
-@media (prefers-reduced-motion:no-preference){html .hero .hero-sub{animation:heroFade 1s ease 2s both}}
-</style>
 <style id="hero-mfs-1210">
 /* 모바일 메인 카피 (2026-12-10): 44px에서 최대 56px로 키움. 가장 긴 줄 "자산과 투자를"(약 5.2em)이 좁은 폰(320px)에서도 한 줄에 들도록 화면 폭에 맞춰 줄어듦 */
 @media (max-width:860px){.hero h1{font-size:clamp(44px,calc((100vw - 40px) / 5.6),56px);line-height:1.08}}
@@ -1318,7 +1310,6 @@ body:not(.menu-open) #hd{background:var(--bg-1)}
   <div class="hero-bt">
     <h1><span class="ln"><span>자산과 투자를 설계하는</span></span><span class="ln"><span>전문가 그룹</span></span></h1>
     <div class="hero-top"><span class="hero-cap" lang="en">PRIVATE BANKING</span><span class="hero-line" aria-hidden="true"></span></div>
-    <p class="hero-sub">고객 한 분 한 분의 상황과 목표에 맞춰 개인 맞춤형 자산관리를 설계합니다.</p>
   </div>
   </div>
 </section>
@@ -1367,7 +1358,7 @@ body:not(.menu-open) #hd{background:var(--bg-1)}
 <section class="sec wrap sx2" id="people">
   <div class="sec-hd">
     <h2 class="big rv">People</h2>
-    <p class="rv d1 nw">전문가 그룹, PLUS 고객 매니저, 외부 전문가가 함께합니다.</p>
+    <p class="rv d1 nw">고객 한 분 한 분의 상황과 목표에 맞춰<span>개인 맞춤형 자산관리를 설계합니다.</span></p>
   </div>
   <div class="sx-c">
 
